@@ -1,0 +1,5 @@
+{
+  "name": "Advanced POS System",
+  "description": "A comprehensive Point of Sale (POS) application for Windows with local database capabilities and fiscal integration. It features an admin dashboard for stock management and reporting, and a streamlined sales interface.",
+  "requestFramePermissions": []
+}
